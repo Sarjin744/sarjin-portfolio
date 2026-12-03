@@ -1,0 +1,46 @@
+[package]
+name = "sarjin-portfolio"
+version = "0.1.0"
+edition = "2021"
+description = "High-performance personal portfolio for SARJIN C powered by Rust, WebAssembly, and WebGPU"
+
+[features]
+default = []
+debug-hooks = ["dep:console_error_panic_hook"]
+perf-debug = []
+
+[dependencies]
+bytemuck = { version = "1.25", features = ["derive"] }
+console_error_panic_hook = { version = "0.1", optional = true }
+js-sys = "0.3"
+wasm-bindgen = "=0.2.130"
+wasm-bindgen-futures = "0.4"
+wgpu = { version = "30.0", default-features = false, features = ["webgpu", "wgsl"] }
+
+[dependencies.web-sys]
+version = "0.3"
+features = [
+    "console",
+    "CanvasGradient",
+    "CanvasRenderingContext2d",
+    "CssStyleDeclaration",
+    "Document",
+    "DomRect",
+    "Element",
+    "EventTarget",
+    "HtmlCanvasElement",
+    "HtmlElement",
+    "Location",
+    "MediaQueryList",
+    "Navigator",
+    "NodeList",
+    "Performance",
+    "PointerEvent",
+    "Window",
+]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"

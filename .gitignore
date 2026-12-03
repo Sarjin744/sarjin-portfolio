@@ -1,0 +1,33 @@
+# Rust & WebAssembly build outputs / caches
+/target/
+/web/pkg/
+/web/*.gz
+**/*.rs.bk
+*.log
+
+# Cloudflare / Wrangler local state
+/.wrangler/
+/.dev.vars
+
+# Temporary & editor / OS files
+*.tmp
+*.temp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+/.vscode/
+/.idea/
+
+# Credentials, tokens, keys, and environment secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.secret
+*.token
+*credentials*

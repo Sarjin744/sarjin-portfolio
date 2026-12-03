@@ -1,4 +1,6 @@
-# Cloudflare Pages configuration (Free plan, static output in web/)
+# Cloudflare Workers Static Assets configuration (Free plan, unlimited static asset requests)
 name = "sarjin-portfolio"
 compatibility_date = "2026-12-01"
-pages_build_output_dir = "web"
+
+[assets]
+directory = "./web"

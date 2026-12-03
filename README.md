@@ -90,10 +90,9 @@ Update `PortfolioData::load()` inside `src/portfolio.rs` to edit your bio, skill
 
 ---
 
-## Cloudflare Pages Deployment (Free Plan)
+## Cloudflare Deployment (Free Plan)
 
-- **Framework preset**: `None`
 - **Build command**: `bash build.sh`
-- **Build output directory**: `web`
+- **Deploy command**: `npx wrangler deploy` (via `[assets] directory = "./web"` in `wrangler.toml`)
 - **Production branch**: `main` (auto-deploys on push)
-- **Security & MIME headers**: Applied automatically from `web/_headers` over HTTPS.
+- **Security & MIME headers**: Applied automatically from `web/_headers` over HTTPS (static asset requests are free and unlimited).

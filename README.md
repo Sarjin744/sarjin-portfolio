@@ -1,6 +1,6 @@
-# SARJIN C — Cybersecurity • Full Stack • DevOps Portfolio
+# SARJIN C — AI-Assisted Software Developer | Application Developer Portfolio
 
-A high-performance personal portfolio built with a **Rust + WebAssembly + WebGPU** core rendering engine and a lightweight HTML/CSS shell—zero React, zero frontend frameworks, and zero external runtime dependencies.
+Personal portfolio for **SARJIN C**, focused on building applications, software products, and web applications using modern development technologies and AI coding agents—powered by a **Rust + WebAssembly + WebGPU** rendering engine with a lightweight HTML/CSS shell.
 
 ---
 

@@ -78,74 +78,89 @@ impl PortfolioData {
         Self {
             profile: ProfileInfo {
                 name: "SARJIN C",
-                positioning: "Cybersecurity • Full Stack • DevOps",
-                hero_eyebrow: "SECURITY-FIRST SYSTEMS & APPLICATION ENGINEERING",
-                intro: "Building security-aware web systems, containerized microservices, and automated DevOps delivery pipelines engineered for reliability and clarity.",
+                positioning: "AI-Assisted Software Developer | Application Developer",
+                hero_eyebrow: "AI-ASSISTED SOFTWARE DEVELOPER",
+                intro: "I build modern applications and software products using AI-powered development workflows. I combine problem-solving, modern technologies and AI coding agents to turn ideas into functional, deployable applications.",
                 github_url: "https://github.com/Sarjin744",
-                about_summary: "Computer Science and Engineering undergraduate focused on the intersection of application security, full-stack development, and DevOps automation. Across my repositories, I build practical systems ranging from URL threat-scoring platforms and Android applications to Kubernetes-orchestrated microservices.",
-                about_focus: "I approach software end to end—combining clean frontend/backend implementation, containerization, infrastructure-as-code, and CI/CD pipelines so applications remain verifiable, secure, and reproducible.",
+                about_summary: "I build applications, software products and web applications using modern development technologies and AI coding agents to accelerate development, problem-solving and implementation.",
+                about_focus: "I work across the full application lifecycle—using AI coding agents to speed up coding, debugging, and iteration while focusing on problem-solving, clean product structure, and reliable deployment.",
                 about_pillars: [
-                    "Security-by-Design Architecture",
-                    "End-to-End Full Stack & Mobile Delivery",
-                    "Automated CI/CD & Cloud-Native DevOps",
+                    "AI-Accelerated Development & Debugging",
+                    "Practical Web, Full Stack & Mobile Apps",
+                    "Automated Builds, Containers & Deployment",
                 ],
             },
             skills: vec![
                 SkillEntry {
-                    name: "Cybersecurity",
-                    domain: "Security",
-                    detail: "Threat risk scoring, JWT authentication, tamper-proof logging, and application hardening.",
+                    name: "AI-Assisted Development",
+                    domain: "Workflow",
+                    detail: "Using AI-powered workflows to accelerate architecture exploration, implementation, debugging, and iteration.",
                 },
                 SkillEntry {
-                    name: "Network Security",
-                    domain: "Security",
-                    detail: "API gateway routing, rate limiting, domain/URL inspection, and service-level security.",
+                    name: "AI Coding Agents",
+                    domain: "Automation",
+                    detail: "Directing coding agents to scaffold features, troubleshoot bugs, refactor modules, and speed up delivery.",
+                },
+                SkillEntry {
+                    name: "Application Development",
+                    domain: "Engineering",
+                    detail: "Turning product ideas into functional, deployable desktop, mobile, and browser-based applications.",
                 },
                 SkillEntry {
                     name: "Full Stack Development",
                     domain: "Engineering",
-                    detail: "Express/FastAPI backend services, React & vanilla web interfaces, and REST APIs.",
+                    detail: "Building Express and FastAPI backend services connected to responsive web frontends and REST APIs.",
                 },
                 SkillEntry {
-                    name: "DevOps",
+                    name: "Web Development",
+                    domain: "Frontend",
+                    detail: "Creating responsive single-page interfaces, interactive components, and browser-ready web experiences.",
+                },
+                SkillEntry {
+                    name: "Software Development",
+                    domain: "Core",
+                    detail: "Structured problem-solving, debugging, modular code organization, and practical feature implementation.",
+                },
+                SkillEntry {
+                    name: "DevOps & Deployment",
                     domain: "Infrastructure",
-                    detail: "Docker, Kubernetes (HPA & Ingress), Terraform, Ansible, Prometheus, and GitHub Actions.",
+                    detail: "Packaging and shipping apps with Docker, Kubernetes, Terraform, Ansible, NGINX, and GitHub Actions.",
+                },
+                SkillEntry {
+                    name: "Git & GitHub",
+                    domain: "Version Control",
+                    detail: "Repository management, branching, automated workflows, and deploying web apps directly from GitHub.",
                 },
                 SkillEntry {
                     name: "Linux",
                     domain: "Systems",
-                    detail: "Shell deployment scripts, NGINX container configuration, and service diagnostics.",
-                },
-                SkillEntry {
-                    name: "Git/GitHub",
-                    domain: "Workflow",
-                    detail: "Version control, CI/CD workflow automation, and GitHub Pages deployment.",
+                    detail: "Shell scripting, container runtime configuration, local server tooling, and environment troubleshooting.",
                 },
                 SkillEntry {
                     name: "MongoDB",
-                    domain: "Data",
-                    detail: "Mongoose schema modeling for users, websites, and analysis records.",
+                    domain: "Database",
+                    detail: "Schema modeling and CRUD persistence with Mongoose for user accounts, records, and application data.",
                 },
                 SkillEntry {
-                    name: "HTML/CSS/JavaScript",
-                    domain: "Frontend",
-                    detail: "Semantic UI structures, responsive styling, and client-side API integration.",
+                    name: "HTML, CSS and JavaScript",
+                    domain: "Web Core",
+                    detail: "Semantic markup, responsive layouts, custom styling, and client-side API integration.",
                 },
                 SkillEntry {
-                    name: "AI-assisted development",
-                    domain: "Velocity",
-                    detail: "Structured prototyping, architectural iteration, and verification-driven engineering.",
+                    name: "Rust and WebAssembly",
+                    domain: "Portfolio Stack",
+                    detail: "Implemented in this portfolio using Rust compiled to WebAssembly alongside a WebGPU rendering pipeline.",
                 },
             ],
             projects: vec![
                 ProjectEntry {
                     title: "Suspicious Website Detector",
-                    category: "Cybersecurity • Full Stack",
-                    filter_group: "Cybersecurity",
+                    category: "Full Stack • Web Application",
+                    filter_group: "Full Stack",
                     // NOTE: Repo had no README/description; summarized strictly from backend/frontend source files.
-                    // EDITABLE: Refine short_description & problem_solved if additional heuristics are added.
-                    short_description: "Full-stack website risk analysis platform with an Express/MongoDB API and React user and admin dashboards.",
-                    problem_solved: "Evaluates submitted websites using domain inspection and risk-scoring utilities while managing authenticated user analyses and admin moderation.",
+                    // EDITABLE: Refine short_description & problem_solved if additional features are added.
+                    short_description: "Full-stack web application with an Express/MongoDB backend and React user and admin dashboards for checking submitted URLs.",
+                    problem_solved: "Evaluates submitted websites with domain inspection and risk-scoring helpers while managing user accounts, saved analysis history, and admin views.",
                     technologies: &["JavaScript", "React", "Node.js", "Express", "MongoDB", "JWT", "Render"],
                     github_url: "https://github.com/Sarjin744/suspicious-website-detector",
                     // EDITABLE: Set Some("https://...") once the Render static site URL is confirmed live.
@@ -154,8 +169,8 @@ impl PortfolioData {
                 },
                 ProjectEntry {
                     title: "BrainSpark Internship Project",
-                    category: "Mobile • Android",
-                    filter_group: "Full Stack",
+                    category: "Mobile • Android Application",
+                    filter_group: "Mobile",
                     short_description: "Animated Android mobile quiz application built with Java and Android Studio featuring real-time scoring and Material UI.",
                     problem_solved: "Gives students and interview-prep learners an interactive MCQ practice flow with ProgressBar tracking, BottomSheetDialog result summaries, and quick quiz restarts.",
                     technologies: &["Java", "Android Studio", "Gradle", "Material UI", "XML Layouts"],
@@ -166,7 +181,7 @@ impl PortfolioData {
                 },
                 ProjectEntry {
                     title: "FanTrack DevOps",
-                    category: "DevOps • Python API",
+                    category: "Backend API • DevOps",
                     filter_group: "DevOps",
                     // NOTE: README.MD in repo was empty; summarized strictly from app/ and IaC/CI files.
                     // EDITABLE: Expand short_description & problem_solved with your project summary.
@@ -180,11 +195,11 @@ impl PortfolioData {
                 },
                 ProjectEntry {
                     title: "Hospital Appointment DevOps",
-                    category: "DevOps • Web App",
+                    category: "Web App • DevOps",
                     filter_group: "DevOps",
                     // NOTE: Repo had no README; summarized strictly from index.html, Dockerfile, deploy.sh, and workflow.
                     // EDITABLE: Update live_demo_url if GitHub Pages is active on your account.
-                    short_description: "Lightweight Hospital Appointment Booking web interface packaged in an NGINX container with automated GitHub Pages delivery.",
+                    short_description: "Lightweight Hospital Appointment Booking web application packaged in an NGINX container with automated GitHub Pages delivery.",
                     problem_solved: "Simplifies client-side appointment booking while automating reproducible NGINX container runs and static CI/CD publishing on push to main.",
                     technologies: &["HTML", "CSS", "JavaScript", "Docker", "NGINX", "Shell", "GitHub Actions"],
                     github_url: "https://github.com/Sarjin744/hospital-appointment-devops",
@@ -194,10 +209,10 @@ impl PortfolioData {
                 },
                 ProjectEntry {
                     title: "Quantum Secure Banking",
-                    category: "Cybersecurity • Microservices • DevOps",
-                    filter_group: "Cybersecurity",
-                    short_description: "Cloud-native microservices banking platform combining real-time fraud risk scoring, Merkle-tree tamper-proof logs, and simulated post-quantum signatures.",
-                    problem_solved: "Protects financial transaction workflows through JWT-gated NGINX routing, Consul discovery, real-time LOW/MEDIUM/HIGH fraud scoring, Kyber/Dilithium signature simulation, and Kubernetes self-healing.",
+                    category: "Microservices • Backend • DevOps",
+                    filter_group: "Full Stack",
+                    short_description: "Cloud-native microservices banking application with NGINX routing, fraud-check rules, Merkle-tree audit logs, and simulated post-quantum signatures.",
+                    problem_solved: "Coordinates multi-service transaction workflows using FastAPI microservices, Consul service discovery, automated Kubernetes scaling, and CI/CD deployment.",
                     technologies: &["Python", "FastAPI", "NGINX", "Consul", "Docker", "Kubernetes", "Terraform", "Prometheus"],
                     github_url: "https://github.com/Sarjin744/quantum-secure-banking",
                     // EDITABLE: Add live cluster URL if exposed publicly.
@@ -207,11 +222,11 @@ impl PortfolioData {
             ],
             education: EducationEntry {
                 degree: "B.Tech Computer Science and Engineering",
-                field_note: "Core foundations in systems architecture, computer networks, cryptography, software engineering, and distributed web applications.",
+                field_note: "Core academic foundations in software engineering, systems architecture, databases, computer networks, and web application development.",
                 highlights: &[
-                    "Computer Networks & Network Security",
-                    "Operating Systems & Linux Environments",
-                    "Database Systems & Cloud-Native Engineering",
+                    "Software Engineering & Application Design",
+                    "Operating Systems, Linux & Computer Networks",
+                    "Database Management & Cloud Deployment",
                 ],
             },
             contacts: vec![
@@ -1111,14 +1126,14 @@ fn build_projects_section(
     let _ = section.set_attribute("data-reveal", "true");
 
     let head_row = create_el(doc, "div", "projects-head-row");
-    let _ = head_row.append_child(&create_section_header(doc, "03 // SELECTED SYSTEMS", "Projects"));
+    let _ = head_row.append_child(&create_section_header(doc, "03 // SELECTED APPLICATIONS", "Projects"));
 
     let filter_bar = create_el(doc, "div", "filter-bar");
     let _ = filter_bar.set_attribute("role", "group");
     let _ = filter_bar.set_attribute("aria-label", "Filter projects by domain");
 
     let mut filter_buttons = Vec::new();
-    for group in ["All", "Cybersecurity", "DevOps", "Full Stack"] {
+    for group in ["All", "Full Stack", "Mobile", "DevOps"] {
         let btn = create_text_el(doc, "button", "filter-pill", group);
         let _ = btn.set_attribute("type", "button");
         let _ = btn.set_attribute("data-selected", if group == "All" { "true" } else { "false" });
